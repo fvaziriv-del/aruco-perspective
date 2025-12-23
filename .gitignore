@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Packaging
+*.egg-info/
+build/
+dist/
+
+# Environments
+.env
+.venv
+venv/
+myenv/
+
+# IDEs
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data / Outputs
+data/expected_outputs/
+tests_out/
+out.*
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.tiff
+*.bmp
+
+# OS
+.DS_Store
+Thumbs.db
